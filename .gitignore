@@ -8,8 +8,6 @@ redis.conf
 *.log
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Build output
@@ -17,7 +15,6 @@ dist/
 build/
 
 # Editor and IDE files
-.vscode/
 .idea/
 *.sublime-*
 *.swp
@@ -31,3 +28,4 @@ pnpm-lock.yaml
 # Miscellaneous
 .DS_Store
 Thumbs.db
+config.bat
